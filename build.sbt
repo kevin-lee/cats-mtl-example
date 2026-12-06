@@ -36,7 +36,7 @@ lazy val props = new {
   val Http4sVersion      = "0.23.38"
   val Http4sBlazeVersion = "0.23.18"
 
-  val PureconfigVersion = "0.17.11"
+  val PureconfigVersion = "0.17.12"
 
   val LogbackVersion = "1.5.38"
 
